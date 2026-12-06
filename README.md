@@ -15,13 +15,13 @@ Use Python 3.11 or newer. Download the original, time-ordered ethanol NPZ from t
 
 ```sh
 python -m pip install "numpy>=1.26" "jax>=0.4.38" "optax>=0.2.4"
-python molecular_lgnn.py geometry
-python molecular_lgnn.py train md17_ethanol.npz runs/ethanol-m3 --family MD17 --model M3
-python molecular_lgnn.py evaluate md17_ethanol.npz runs/ethanol-m3
+python src/molecular_lgnn.py geometry
+python src/molecular_lgnn.py train md17_ethanol.npz runs/ethanol-m3 --family MD17 --model M3
+python src/molecular_lgnn.py evaluate md17_ethanol.npz runs/ethanol-m3
 ```
 
 Training saves the best validation checkpoint as `best.npz`. Evaluation prints held-out rollout errors and force metrics as JSON.
 
-The main CLI lives in [`molecular_lgnn.py`](molecular_lgnn.py). Use [`run_local_study.py`](run_local_study.py) for the multi-seed ethanol and aspirin comparison and [`paper_figs/`](paper_figs/) for the analysis and plotting scripts.
+Use [`src/run_local_study.py`](src/run_local_study.py) to run the multi-seed ethanol and aspirin comparison and its ablations. Run `python src/run_local_study.py --help` for dataset paths, device options, and result summaries.
 
 The graph architecture draws on [Bhattoo, Ranu, and Krishnan’s LGNN](https://github.com/M3RG-IITD/LGNN).

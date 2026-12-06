@@ -5,8 +5,3 @@ __pycache__/
 *.log
 *.npz
 /runs/
-/kaggle/_upload/
-/kaggle/_upload_cpu/
-/oci_cloud/state.json
-/paper_figs/figdata/
-/paper_figs/figures/
