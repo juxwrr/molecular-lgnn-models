@@ -1,0 +1,80 @@
+[
+ {
+  "run": "aspirin/noise_1e-3/M3_s1",
+  "system": "aspirin",
+  "tag": "noise_1e-3",
+  "model": "M3",
+  "seed": 1,
+  "extra": [
+   "--noise",
+   "0.001"
+  ],
+  "width": 48
+ },
+ {
+  "run": "aspirin/noise_1e-3/M3_s2",
+  "system": "aspirin",
+  "tag": "noise_1e-3",
+  "model": "M3",
+  "seed": 2,
+  "extra": [
+   "--noise",
+   "0.001"
+  ],
+  "width": 48
+ },
+ {
+  "run": "aspirin/main/M2_s3",
+  "system": "aspirin",
+  "tag": "main",
+  "model": "M2",
+  "seed": 3,
+  "extra": [],
+  "width": 89
+ },
+ {
+  "run": "aspirin/main/M2_s4",
+  "system": "aspirin",
+  "tag": "main",
+  "model": "M2",
+  "seed": 4,
+  "extra": [],
+  "width": 89
+ },
+ {
+  "run": "aspirin/noise_1e-3/M2_s0",
+  "system": "aspirin",
+  "tag": "noise_1e-3",
+  "model": "M2",
+  "seed": 0,
+  "extra": [
+   "--noise",
+   "0.001"
+  ],
+  "width": 89
+ },
+ {
+  "run": "aspirin/noise_1e-3/M2_s1",
+  "system": "aspirin",
+  "tag": "noise_1e-3",
+  "model": "M2",
+  "seed": 1,
+  "extra": [
+   "--noise",
+   "0.001"
+  ],
+  "width": 89
+ },
+ {
+  "run": "aspirin/noise_1e-3/M2_s2",
+  "system": "aspirin",
+  "tag": "noise_1e-3",
+  "model": "M2",
+  "seed": 2,
+  "extra": [
+   "--noise",
+   "0.001"
+  ],
+  "width": 89
+ }
+]
