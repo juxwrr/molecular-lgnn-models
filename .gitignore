@@ -4,4 +4,5 @@ __pycache__/
 .claude/
 *.log
 *.npz
+!/checkpoints/*/m3-seed-0/best.npz
 /runs/

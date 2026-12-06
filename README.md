@@ -26,4 +26,12 @@ Use [`src/run_local_study.py`](src/run_local_study.py) to run the multi-seed eth
 
 Run `python src/trajectory_checks.py md17_ethanol.npz md17_aspirin.npz` for the model-free MD17 diagnostics. Add `--rollout-dir PATH` to compare trajectory-implied forces with reference forces on the saved M3 test windows.
 
+## Pretrained checkpoints
+
+The main M3 run at seed 0 is available for [ethanol](checkpoints/ethanol/m3-seed-0), [aspirin](checkpoints/aspirin/m3-seed-0), and [Ac-Ala3-NHMe](checkpoints/ac-ala3-nhme/m3-seed-0). Each folder includes the trained weights, run metadata, and `evaluation.json` for 500 held-out windows.
+
+```sh
+python src/molecular_lgnn.py evaluate md17_ethanol.npz checkpoints/ethanol/m3-seed-0
+```
+
 The graph architecture draws on [Bhattoo, Ranu, and Krishnan’s LGNN](https://github.com/M3RG-IITD/LGNN).
