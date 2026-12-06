@@ -1,0 +1,16 @@
+{
+  "windows": 500,
+  "rmse_K16_A": 0.034904492705547116,
+  "rmse_K100_A": 0.26950988199558096,
+  "carbon_gauge": 0.24723129559741713,
+  "mass_amu": {
+    "1": 0.9778076617873479,
+    "6": 12.011,
+    "8": 16.199390682227243
+  },
+  "interatom_hessian_fraction": 0.0,
+  "total_energy_offset_R2": 0.6873894461235339,
+  "static_potential_offset_R2": 0.38009047639864313,
+  "force_component_MAE_kcal_mol_A": 5.03380051075971,
+  "force_cosine": 0.9397174596160319
+}
