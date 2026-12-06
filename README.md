@@ -4,10 +4,10 @@ Research code for comparing four models of molecular dynamics trained on atom po
 
 | ID | Model |
 | --- | --- |
-| `M1` | Plain Lagrangian neural network |
-| `M2` | Atomwise Lagrangian neural network |
-| `M3` | Lagrangian graph neural network with bond-angle features |
-| `M6` | Graph Network Simulator that predicts accelerations |
+| [`M1`](src/m1_plain_lnn.py) | Plain Lagrangian neural network |
+| [`M2`](src/m2_decoupled_lnn.py) | Atomwise Lagrangian neural network |
+| [`M3`](src/m3_lgnn_angles.py) | Lagrangian graph neural network with bond-angle features |
+| [`M6`](src/m4_gns.py) | Graph Network Simulator that predicts accelerations |
 
 ## Quick start
 
@@ -23,5 +23,7 @@ python src/molecular_lgnn.py evaluate md17_ethanol.npz runs/ethanol-m3
 Training saves the best validation checkpoint as `best.npz`. Evaluation prints held-out rollout errors and force metrics as JSON.
 
 Use [`src/run_local_study.py`](src/run_local_study.py) to run the multi-seed ethanol and aspirin comparison and its ablations. Run `python src/run_local_study.py --help` for dataset paths, device options, and result summaries.
+
+Run `python src/trajectory_checks.py md17_ethanol.npz md17_aspirin.npz` for the model-free MD17 diagnostics. Add `--rollout-dir PATH` to compare trajectory-implied forces with reference forces on the saved M3 test windows.
 
 The graph architecture draws on [Bhattoo, Ranu, and Krishnan’s LGNN](https://github.com/M3RG-IITD/LGNN).
