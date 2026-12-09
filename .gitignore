@@ -5,4 +5,5 @@ __pycache__/
 *.log
 *.npz
 !/checkpoints/*/m3-seed-0/best.npz
+!/checkpoints/ethanol-od/m3-atom-seed-0/best.npz
 /runs/
