@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "last_step": 20000,
+  "best_step": 20000,
+  "best_validation_rmse_A": 0.007463870371197107
+}
