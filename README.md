@@ -21,6 +21,10 @@ python src/molecular_lgnn.py evaluate md17_ethanol.npz checkpoints/ethanol/m3-se
 
 To train your own checkpoint, run `python src/molecular_lgnn.py train md17_ethanol.npz runs/ethanol-m3 --family MD17 --model M3`. See [the study runner](src/run_local_study.py) for the multi-seed MD17 comparison.
 
+## Molecular dynamics experiments
+
+The [additional experiments](experiments/molecular_physics) include a five-frame mass estimator, thermostat and finite-difference checks, isotope controls, force-supervised training, ablations, and long simulations. Start with the three trajectory analyses to test the physics without training a network.
+
 ## Checkpoints and analysis
 
 - **M3, seed 0.** [Ethanol](checkpoints/ethanol/m3-seed-0), [aspirin](checkpoints/aspirin/m3-seed-0), and [Ac-Ala3-NHMe](checkpoints/ac-ala3-nhme/m3-seed-0). Each folder has weights, run metadata, and the evaluation on 500 held-out windows.
